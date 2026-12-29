@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Free Live Medicare Class | LegacyBridge Insurance Solutions</title>
+<meta name="description" content="A free live educational class for people born in 1962 or starting Part B after working past 65. When to sign up, what Medicare covers and what it does not.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--white) 30%,var(--mist))}
+.hero-grid{display:grid;grid-template-columns:minmax(0,.98fr) minmax(0,1.02fr);gap:40px;align-items:center;min-height:min(980px,100vh);padding-top:30px;padding-bottom:44px}
+.logo{width:196px;margin-left:-5px}
+h1{margin-top:34px;font-size:64px;line-height:1.045;letter-spacing:-1.7px}
+.sub{margin-top:26px;font-size:21px;line-height:1.52;max-width:29em}.sub b{color:var(--navy)}
+.act{display:flex;align-items:center;flex-wrap:wrap;gap:16px 26px;margin-top:32px}.act .risk b{color:var(--navy)}
+.vis{position:relative;margin-right:-96px}.vis svg{width:100%;overflow:visible}
+.mail{position:absolute;background:#fff;border-radius:10px;padding:20px 22px 22px;width:252px;box-shadow:0 0 0 1px var(--line),0 34px 50px -26px rgba(4,39,84,.6)}
+.mail small{display:block;font-size:13px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:var(--slate-d)}
+.mail b{display:block;margin-top:6px;font-size:19px;line-height:1.24;font-weight:700;color:var(--navy);max-width:10.6em}
+.stamp{position:absolute;right:-20px;bottom:-17px;padding:4px 14px 5px;border:3px solid currentColor;border-radius:8px;background:#fff;font:800 25px/1.1 var(--sans);transform:rotate(-7deg)}
+.toss{left:-6px;bottom:4px;transform:rotate(-6deg);background:#EEF1F4}.toss b{color:var(--slate-d);text-decoration:line-through;text-decoration-thickness:2px}.toss .stamp{color:var(--slate-d)}
+.keep{right:92px;bottom:-26px;transform:rotate(3deg)}.keep .stamp{color:var(--azure)}
+.tag{position:absolute;right:58px;top:48%;padding:11px 18px 12px;border-radius:16px;background:var(--white);box-shadow:0 0 0 1px var(--line),0 22px 34px -18px rgba(4,39,84,.5);font-size:15.5px;line-height:1.3;color:var(--slate-d);max-width:182px}
+.tag b{display:block;font:600 21px/1.2 var(--serif);color:var(--navy)}
+@media(max-width:1180px){h1{font-size:52px;letter-spacing:-1.2px}.mail{width:214px;padding:15px 17px}.mail b{font-size:16.5px}.stamp{bottom:-27px;font-size:22px}.vis{margin-right:-60px}.keep{right:50px}.tag{right:50px}}
+@media(max-width:980px){.hero-grid{display:block;min-height:0;padding-top:18px;padding-bottom:64px}.logo{width:138px}h1{margin-top:18px;font-size:clamp(33px,9.9vw,56px);letter-spacing:-.9px}.sub{margin-top:16px;font-size:19px;line-height:1.46}.act{margin-top:22px;gap:12px}.act .btn{width:100%;max-width:460px}.act .risk{width:100%}
+.vis{margin:26px -20px 0;max-width:none}.toss{left:16px;bottom:0}.keep{right:22px;bottom:-34px}.tag{right:20px}}
+@media(max-width:520px){.mail{width:172px;padding:12px 13px 15px}.mail small{font-size:11.5px;letter-spacing:.6px}.mail b{font-size:15.5px}.stamp{font-size:18px;right:-6px;bottom:-15px}.tag{top:42%;right:12px;padding:8px 12px 9px;font-size:13.5px;max-width:138px}.tag b{font-size:18px}}
+@media(max-height:620px) and (max-width:520px){.sub{font-size:17.5px}.logo{width:112px}h1{font-size:30px;margin-top:10px}}
+@media(max-width:350px){.btn{font-size:19px;padding-left:24px;gap:12px}}
+.lead{margin-top:22px;font-size:21.5px;line-height:1.52;max-width:29em}.dark .lead{color:var(--w75)}
+.prob{background:var(--mist)}.prob-top{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:76px;align-items:center}
+.prob figure img{width:100%;aspect-ratio:1.36;object-fit:cover}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:72px;border-top:1px solid var(--line)}
+.three li{padding:30px 40px 0 0}.three li+li{padding-left:40px;border-left:1px solid var(--line)}
+.three b{font:500 italic 25px/1 var(--serif);color:var(--azure)}.three h3{margin-top:12px;font-size:28px;line-height:1.15;letter-spacing:-.4px}.three p{margin-top:12px}
+.cost{background:var(--white)}.cost-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:80px;align-items:center}.cost h2{font-size:46px;letter-spacing:-1px;line-height:1.1}
+.piers{padding:36px 38px 30px;border-radius:30px;background:var(--mist);box-shadow:0 0 0 1px var(--line)}
+.piers-h{font-weight:700;color:var(--navy);font-size:20px}
+.piers ul{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;align-items:end;margin-top:26px;border-bottom:3px solid var(--navy);padding-bottom:0}
+.piers li{display:flex;flex-direction:column;position:relative;margin-bottom:-46px}
+.piers b{font-size:21px;font-weight:800;letter-spacing:-.4px;color:var(--navy);text-align:center;font-variant-numeric:tabular-nums}
+.piers i{display:block;margin-top:8px;border-radius:8px 8px 0 0;height:calc((var(--h) + var(--p))*.98px);background:linear-gradient(180deg,var(--navy) calc(var(--p)*.98px),#B3C1CE calc(var(--p)*.98px))}
+.piers span{height:46px;padding-top:12px;text-align:center;font-size:16.5px;font-weight:600;line-height:1.2;color:var(--body);white-space:nowrap}
+.src{margin-top:64px;font-size:16px;line-height:1.5;color:var(--slate-d)}
+.cross-h{text-align:center;max-width:900px;margin:0 auto}.cross-h h2{margin-top:16px;font-size:62px}.cross-h h2 em{display:block}.cross-h .lead{margin-left:auto;margin-right:auto}
+.bridge{max-width:1100px;margin:64px auto 0}.bridge svg{width:100%;height:270px}
+.deck{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}
+.deck li{display:grid;place-items:center;height:86px;background:rgba(169,189,208,.2);font:600 38px/1 var(--serif);color:#fff}
+.deck li:first-child{border-radius:14px 0 0 14px}.deck li:last-child{border-radius:0 14px 14px 0}.deck .on{background:var(--white);color:var(--navy);font-size:52px;transform:scaleY(1.14);border-radius:12px}
+.deck-k{display:grid;grid-template-columns:3fr 1fr 3fr;margin-top:18px;text-align:center;font-size:18px;font-weight:600;color:var(--w90)}.deck-k span:nth-child(2){color:#fff;white-space:nowrap;justify-self:center}
+.notes{display:grid;grid-template-columns:3fr 4fr;gap:5px;margin-top:26px;text-align:center;font-size:18.5px;line-height:1.45;color:var(--w75)}.notes b{display:block;color:#fff;font-size:20px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px;margin-top:76px;padding-top:44px;border-top:1px solid var(--w18)}
+.steps b{font:500 italic 25px/1 var(--serif);color:#A9CBEA}.steps h3{margin-top:12px;font-size:29px;line-height:1.15;letter-spacing:-.4px}.steps p{margin-top:10px;color:var(--w75)}
+.mid{display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px;margin-top:64px}
+.who{background:var(--white)}.who-top{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:76px;align-items:center}.who-top img{width:100%;aspect-ratio:1.6;object-fit:cover;object-position:40% 30%}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:56px}.cards .bez{background:var(--mist)}.cards .bez>div{height:100%;padding:38px 40px 40px;background:#fff;box-shadow:0 0 0 1px var(--line)}
+.big{display:block;font:600 92px/.9 var(--serif);letter-spacing:-4px;color:var(--navy);font-variant-numeric:lining-nums}.cards h3{margin-top:22px;font-size:30px;line-height:1.15;letter-spacing:-.4px}.cards p{margin-top:12px}
+.not{margin:36px auto 0;text-align:center;max-width:44em;color:var(--slate-d)}.not b{color:var(--navy)}
+.host{background:linear-gradient(180deg,var(--mist),var(--mist-2));padding-bottom:0}.host-grid{display:grid;grid-template-columns:minmax(0,.84fr) minmax(0,1.16fr);gap:84px;align-items:center;padding-bottom:120px}
+.host svg{width:100%;height:auto;overflow:visible}
+.ticks{margin-top:30px;border-top:1px solid var(--line)}.ticks li{position:relative;padding:17px 0 17px 44px;border-bottom:1px solid var(--line);font-size:20.5px}.ticks b{color:var(--navy)}
+.ticks li::before{content:"";position:absolute;left:0;top:19px;width:28px;height:28px;border-radius:50%;background:var(--navy) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6.5 12.5l3.6 3.6 7.4-8'/%3E%3C/svg%3E") center/22px no-repeat}
+.faq{background:var(--white)}.faq dl{display:grid;grid-template-columns:1fr 1fr;column-gap:72px;margin-top:48px;border-top:2px solid var(--navy)}
+.faq dl>div{padding:28px 0 30px;border-bottom:1px solid var(--line)}.faq dt{font:600 25px/1.22 var(--serif);color:var(--navy)}.faq dd{margin-top:10px}
+.nb{white-space:nowrap}.bl{display:block}
+.close{position:relative;overflow:hidden;background:var(--navy);text-align:center}
+.close picture{position:absolute;left:0;right:0;bottom:0;height:640px}.close picture img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.close picture::after{content:"";position:absolute;inset:-1px 0 0;background:linear-gradient(180deg,var(--navy),rgba(4,39,84,.72) 16%,rgba(4,39,84,.12) 44%,rgba(4,39,84,.2))}
+.close .wrap{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;padding-top:112px;padding-bottom:570px}.close h2{font-size:72px;letter-spacing:-2px}.close .lead{color:var(--w90)}.close .btn{margin-top:34px}.close .risk{margin-top:18px;color:var(--w90)}
+dialog{border:0;padding:0;background:transparent;width:min(520px,calc(100vw - 20px));max-height:calc(100dvh - 16px);overflow:auto;border-radius:30px}dialog::backdrop{background:rgba(2,20,44,.78)}
+dialog[open]{animation:pop .5s var(--spring)}@keyframes pop{from{opacity:0;transform:translateY(20px) scale(.98)}}
+.card{position:relative;background:var(--white);padding:32px 32px 26px}.card h2{font-size:38px;letter-spacing:-.8px;padding-right:50px}.card>p{margin-top:6px;font-size:18px;color:var(--slate-d)}
+.x{position:absolute;top:20px;right:20px;width:48px;height:48px;border:0;border-radius:50%;background:var(--mist);color:var(--navy);display:grid;place-items:center;cursor:pointer}.x svg{width:20px}
+form{display:grid;gap:15px;margin-top:20px}label{display:block;font-size:17px;font-weight:700;color:var(--navy);margin-bottom:6px}
+input{width:100%;height:60px;padding:0 18px;border:1.5px solid #8494A4;border-radius:14px;background:#fff;color:var(--navy);font:500 19px var(--sans)}input:focus{outline:3px solid rgba(42,101,158,.3);outline-offset:0;border-color:var(--azure)}
+.err{display:none;margin-top:6px;font-size:16px;font-weight:600;color:#A3261F}.bad .err{display:block}.bad input{border-color:#A3261F}
+form .btn{width:100%;margin-top:4px}.consent{font-size:14.5px;line-height:1.45;color:var(--slate-d)}
+@media(max-width:1180px){h2,.cross-h h2{font-size:46px}.cost h2{font-size:40px}.prob-top,.cost-grid,.who-top,.host-grid{gap:48px}.close h2{font-size:58px}.piers{padding:28px 22px}.piers ul{gap:10px}.piers b{font-size:18px}.piers span{font-size:15px}}
+@media(max-width:980px){h2,.cross-h h2,.cost h2{font-size:clamp(34px,9vw,46px)}.lead{font-size:20px;margin-top:16px}
+.prob-top,.cost-grid,.who-top,.host-grid,.faq dl,.cards{display:block}.prob-top>div,.cost-grid>.piers,.who-top figure{margin-top:36px}
+.three,.steps{display:block;margin-top:44px;padding-top:0}.three li,.three li+li{display:grid;grid-template-columns:46px minmax(0,1fr);padding:26px 0;border-left:0;border-bottom:1px solid var(--line)}.three p{grid-column:2;margin-top:8px}.three h3{margin-top:-3px;font-size:26px}
+.piers{padding:26px 20px 24px}.piers ul{display:grid;grid-template-columns:1fr;gap:12px;border:0;margin-top:18px}.piers li{display:grid;grid-template-columns:auto 1fr;row-gap:6px;margin:0;align-items:baseline}.piers span{order:-1;height:auto;padding:0;font-size:18px;text-align:left}.piers b{font-size:22px;text-align:right}.piers i{grid-column:1/3;margin:0;height:26px;border-radius:6px;width:calc((var(--h) + var(--p))/314.1*100%);background:linear-gradient(90deg,#B3C1CE calc(var(--h)/(var(--h) + var(--p))*100%),var(--navy) 0)}.src{margin-top:20px}
+.bridge{margin-top:40px}.bridge svg{height:130px}.deck{gap:3px}.deck li{height:62px;font-size:27px}.deck .on{font-size:32px}.deck-k{font-size:16px;line-height:1.2;grid-template-columns:3fr 1.6fr 3fr}.deck-k span:nth-child(2){white-space:normal}.notes{display:grid;grid-template-columns:1fr;gap:14px;text-align:left;border-top:1px solid var(--w18);padding-top:20px}.notes b{font-size:20px}
+.steps li{display:grid;grid-template-columns:46px minmax(0,1fr);padding:24px 0;border-bottom:1px solid var(--w18)}.steps h3{margin-top:-3px;font-size:26px}.mid{margin-top:40px}.mid .btn,.close .btn{width:100%;max-width:460px}
+.cards{margin-top:36px}.cards .bez+.bez{margin-top:16px}.cards .bez>div{padding:28px 24px 30px}.big{font-size:76px}.not{text-align:left}
+.host-grid{padding-bottom:76px}.host figure{max-width:440px;margin:0 auto 36px}
+.faq dl{margin-top:30px}.faq dl>div{padding:0}.faq dt{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:22px 0;font-size:23px;cursor:pointer}.faq dt::after{content:"";flex:none;width:14px;height:14px;border:solid var(--azure);border-width:0 3px 3px 0;transform:rotate(45deg) translate(-3px,-3px);transition:transform .4s var(--spring)}.faq .open dt::after{transform:rotate(225deg) translate(-3px,-3px)}.js .faq dl>div:not(.open) dd{display:none}.faq dd{margin:0;padding:0 0 24px}
+.close picture{height:440px}.close picture img{object-position:30% 0}.close .wrap{padding-top:76px;padding-bottom:400px}.close h2{font-size:clamp(42px,12vw,58px);letter-spacing:-1.2px}}
+@media(max-width:520px){.card{padding:24px 18px 20px}.card h2{font-size:32px}form{gap:12px;margin-top:14px}input{height:56px}}
+</style>
+</head>
+<body>
+<main id="page">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-t">
+      <img class="logo" src="assets/logo.svg" width="3548" height="1774" alt="LegacyBridge Insurance Solutions">
+      <h1 class="rise">Born in 1962? You get seven months to sign up for Medicare. <em>Get it right the first time.</em></h1>
+      <p class="sub rise d1">Join Seth's free live class. <b>Worked past 65 and starting Part B now? It's for you too.</b> He'll show you when to sign up, what Medicare covers and what it leaves for you to pay.</p>
+      <div class="act rise d2">
+        <button class="btn" type="button" data-open><span>Save My Free Seat</span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button>
+        <p class="risk"><b data-when>Live online every week.</b><br>Free. No plans sold in class.</p>
+      </div>
+    </div>
+    <div class="vis" role="img" aria-label="Seth from LegacyBridge Insurance Solutions, with one piece of Medicare mail to throw away and one to keep">
+      <svg viewBox="0 0 760 640" aria-hidden="true">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A9BDCF"/><stop offset="1" stop-color="#EDF2F6"/></linearGradient>
+          <linearGradient id="arc" x1="0" y1="0" x2="1" y2=".7"><stop offset="0" stop-color="#10498F"/><stop offset=".6" stop-color="#042754"/></linearGradient>
+          <linearGradient id="slt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6F7D8A"/><stop offset="1" stop-color="#A3B1BE"/></linearGradient>
+          <clipPath id="inn"><path d="M34 540C122 292 246 136 400 134 566 134 716 270 830 500V524L34 604Z"/></clipPath>
+          <clipPath id="body"><path d="M-40-40H800V458C640 446 380 470 120 600L-40 640Z"/></clipPath>
+        </defs>
+        <g clip-path="url(#inn)"><path fill="url(#sky)" d="M0 100H860V600H0Z"/><path fill="#0B3568" opacity=".88" d="M118 100h13v440h-13zM196 100h13v440h-13zM590 100h13v400h-13zM668 100h13v400h-13zM746 100h13v400h-13z"/></g>
+        <path fill="url(#arc)" d="M-46 566C60 262 216 52 404 52c200 0 366 180 480 448l-54 0C716 270 566 134 400 134 246 136 122 292 34 540 6 552-20 560-46 566Z"/>
+        <path fill="none" stroke="#FDFDFD" stroke-width="7" d="M470 78C640 118 770 280 862 500"/>
+        <image href="assets/seth.webp" x="146" y="88" width="490" height="489" clip-path="url(#body)"/>
+        <path fill="url(#slt)" d="M-30 612C170 496 440 432 900 462 580 452 330 510 120 634Z"/>
+        <path fill="#042754" d="M150 640C330 520 520 476 900 484 1220 492 1500 530 1900 610V730C1500 610 1200 560 900 550 640 524 480 560 320 666Z"/>
+      </svg>
+      <div class="mail toss"><small>Open Immediately</small><b>FINAL NOTICE about your Medicare benefits</b><span class="stamp">Trash</span></div>
+      <div class="mail keep"><small>Your 7 Months</small><b>The dates you can sign up for Part B</b><span class="stamp">Keep</span></div>
+      <p class="tag"><b>Seth</b>Licensed insurance agent, your teacher</p>
+    </div>
+  </div>
+</section>
+<section class="sec prob">
+  <div class="wrap">
+    <div class="prob-top">
+      <figure class="bez rv"><img src="assets/letter.webp" width="1500" height="1044" loading="lazy" alt="A couple in their sixties sitting on the sofa, puzzling over a letter"></figure>
+      <div class="rv">
+        <h2>The mail starts months early. <span class="nb">The answers don't.</span></h2>
+        <p class="lead">Everybody wants you to pick a plan. Almost nobody tells you what has to happen first.</p>
+      </div>
+    </div>
+    <ol class="three">
+      <li class="rv"><b>01</b><h3>When your window closes</h3><p>You get seven months around your 65th birthday to sign up. Miss it without other coverage that counts, and you may wait longer for coverage and pay more.</p></li>
+      <li class="rv"><b>02</b><h3>Whether your work plan counts</h3><p>Coverage from a current job may let you wait. COBRA doesn't stop the clock, and retiree coverage usually doesn't either.</p></li>
+      <li class="rv"><b>03</b><h3>What Medicare leaves to you</h3><p>There are premiums and deductibles. And Original Medicare doesn't cover most dental care, eyeglasses or hearing aids.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec cost">
+  <div class="wrap cost-grid">
+    <div class="rv">
+      <h2>Sign up late for Part&nbsp;B and you can pay more every month, <em>for as long as you have it.</em></h2>
+      <p class="lead">The penalty is 10% for each full year you could have had Part B and didn't. For most people, it never goes away.</p>
+    </div>
+    <div class="piers rv">
+      <p class="piers-h">Monthly Part B premium in 2027</p>
+      <ul>
+        <li style="--h:209.4;--p:0"><b>$209.40</b><i></i><span>On time</span></li>
+        <li style="--h:209.4;--p:20.9"><b>$230.30</b><i></i><span>1 year late</span></li>
+        <li style="--h:209.4;--p:41.9"><b>$251.30</b><i></i><span>2 years late</span></li>
+        <li style="--h:209.4;--p:62.8"><b>$272.20</b><i></i><span>3 years late</span></li>
+        <li style="--h:209.4;--p:104.7"><b>$314.10</b><i></i><span>5 years late</span></li>
+      </ul>
+      <p class="src">Standard premium, Medicare.gov. Higher incomes pay more. If you had coverage from a current job, you may not owe a penalty.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark cross">
+  <div class="wrap">
+    <div class="cross-h rv">
+      <p class="eye">The Medicare Bridge</p>
+      <h2>You don't need another brochure. <em>You need a way across.</em></h2>
+      <p class="lead">Medicare gives most people a seven-month bridge from the coverage they have to the coverage they need. In class, Seth walks you across it.</p>
+    </div>
+    <div class="bridge rv">
+      <svg viewBox="0 0 1180 300" preserveAspectRatio="none" aria-hidden="true">
+        <defs><linearGradient id="ba" x1="0" x2="1"><stop offset="0" stop-color="#7C8995"/><stop offset=".5" stop-color="#FDFDFD"/><stop offset="1" stop-color="#7C8995"/></linearGradient>
+        <clipPath id="bc"><path d="M22 300C200 90 380 34 590 34s390 56 568 266Z"/></clipPath></defs>
+        <g clip-path="url(#bc)" stroke="#A9BDD0" stroke-opacity=".55" stroke-width="3" vector-effect="non-scaling-stroke"><path d="M84.3 0V300M252.9 0V300M421.4 0V300M758.6 0V300M927.1 0V300M1095.7 0V300"/><path stroke="#FDFDFD" stroke-opacity="1" stroke-width="5" d="M590 0V300"/></g>
+        <path fill="url(#ba)" d="M0 300C190 70 372 6 590 6s400 64 590 294h-22C980 90 800 34 590 34S200 90 22 300Z"/>
+      </svg>
+      <ol class="deck"><li>3</li><li>2</li><li>1</li><li class="on">65</li><li>1</li><li>2</li><li>3</li></ol>
+      <div class="deck-k"><span>Months before</span><span>Birthday month</span><span>Months after</span></div>
+      <div class="notes"><p><b>Sign up on this side</b>Part B starts the month you turn 65.</p><p><b>Sign up here or later</b>Part B starts the month after you sign up.</p></div>
+    </div>
+    <ol class="steps">
+      <li class="rv"><b>01</b><div><h3>Your dates</h3><p>When your window opens and closes, and what changes if you kept working.</p></div></li>
+      <li class="rv"><b>02</b><div><h3>Parts A, B, C and D</h3><p>What each one covers and what it costs you, in plain English.</p></div></li>
+      <li class="rv"><b>03</b><div><h3>What's left to pay</h3><p>The two main ways people cover the gaps, and how to tell which one fits you.</p></div></li>
+    </ol>
+    <div class="mid rv"><button class="btn" type="button" data-open><span>Save My Free Seat</span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button><p class="risk" data-line>Live online every week. Free. No plans sold in class.</p></div>
+  </div>
+</section>
+
+<section class="sec who">
+  <div class="wrap">
+    <div class="who-top">
+      <h2 class="rv">Two kinds of people should be in this class.</h2>
+      <figure class="bez rv"><img src="assets/couple.webp" width="1500" height="1023" loading="lazy" alt="The same couple smiling together at a laptop"></figure>
+    </div>
+    <div class="cards">
+      <article class="bez rv"><div><span class="big">1962</span><h3>You were born in 1962</h3><p>You turn 65 in 2027. Your seven months are coming up, or they've already started.</p></div></article>
+      <article class="bez rv"><div><span class="big">65+</span><h3>You worked past 65</h3><p>You waited on Part B because you or your spouse had coverage from a job. When the job or that coverage ends, you get eight months to sign up.</p></div></article>
+    </div>
+    <p class="not rv"><b>Bring your husband or wife.</b> And if you've had Medicare for years and only want to switch plans, this isn't the right class for you.</p>
+  </div>
+</section>
+
+<section class="sec host">
+  <div class="wrap host-grid">
+    <figure class="rv"><svg viewBox="0 0 560 600" role="img" aria-label="Seth, smiling, in a blue button-down shirt"><defs><clipPath id="hp"><path d="M0-40H560V572a28 28 0 0 1-28 28H28a28 28 0 0 1-28-28Z"/></clipPath><linearGradient id="hs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8E9DAB"/><stop offset="1" stop-color="#C6D2DC"/></linearGradient></defs>
+      <path fill="url(#hs)" d="M0 250C70 130 170 70 280 70s210 60 280 180V572a28 28 0 0 1-28 28H28a28 28 0 0 1-28-28Z"/><image href="assets/seth-blue.webp" x="-8" y="-24" width="576" height="687" clip-path="url(#hp)"/></svg></figure>
+    <div class="rv">
+      <h2>Hi, I'm Seth. <em class="bl">I'll be your teacher.</em></h2>
+      <p class="lead">I'm a licensed insurance agent with LegacyBridge Insurance Solutions, and I enjoy working with people who are new to Medicare. You bring the questions. I'll give you the answers without the alphabet soup.</p>
+      <ul class="ticks"><li><b>Licensed in nine states.</b></li><li><b>I teach every class live.</b> It's never a recording.</li><li><b>Ask me anything in the chat.</b> I'll answer it on the spot.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec faq">
+  <div class="wrap">
+    <h2 class="rv">Frequently Asked Questions</h2>
+    <dl class="rv">
+      <div><dt>What does it cost?</dt><dd>Nothing. The class is free.</dd></div>
+      <div><dt>Are you going to sell me something?</dt><dd>Not in class. It's an educational event, so no plans are presented. If you want help with your own situation afterward, you can book a one-on-one with Seth. That's up to you.</dd></div>
+      <div><dt>Doesn't Medicare sign me up by itself?</dt><dd>Only if you're already getting Social Security for at least four months before you turn 65. If you're not, you have to sign up yourself.</dd></div>
+      <div><dt>I'm still working. Do I need Part B now?</dt><dd>It depends on your employer's coverage. Some people can wait with no penalty and some can't. Seth covers how to tell the difference.</dd></div>
+      <div><dt>Can my spouse watch with me?</dt><dd>Yes, please. One seat covers you both.</dd></div>
+      <div><dt>I'm not good with computers.</dt><dd>If you can tap a link on your phone, you can join. We'll send the link by text and by email.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="close dark">
+  <picture><source media="(max-width:700px)" srcset="assets/bridge-m.webp"><img src="assets/bridge.webp" width="2400" height="1350" loading="lazy" alt=""></picture>
+  <div class="wrap rv">
+    <h2>Get to Medicare <em>without a gap.</em></h2>
+    <p class="lead">Know your dates, know your options, and clear off the kitchen table.</p>
+    <button class="btn" type="button" data-open><span>Save My Free Seat</span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button>
+    <p class="risk" data-line>Live online every week. Free. No plans sold in class.</p>
+  </div>
+</section>
+<dialog id="dlg" aria-labelledby="dh"><div class="card">
+  <button class="x" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <h2 id="dh">Save Your Free Seat</h2>
+  <p data-line>Live online every week. Free. No plans sold in class.</p>
+  <form id="reg" novalidate>
+    <div class="f"><label for="full_name">Full Name</label><input id="full_name" name="full_name" autocomplete="name" aria-describedby="e1" required><span class="err" id="e1">Please add your first and last name.</span></div>
+    <div class="f"><label for="email">Email Address</label><input id="email" name="email" type="email" autocomplete="email" aria-describedby="e2" required><span class="err" id="e2">Please add a working email address.</span></div>
+    <div class="f"><label for="phone">Phone Number</label><input id="phone" name="phone" type="tel" autocomplete="tel" aria-describedby="e3" required><span class="err" id="e3">Please add a 10-digit phone number.</span></div>
+    <button class="btn" type="submit"><span>Save My Free Seat</span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button>
+    <p class="consent">By saving your seat, you agree that LegacyBridge Insurance Solutions may call, text and email you at the number and address above about this class and your Medicare options, including with automated messages. You don't have to agree in order to buy anything. Message and data rates may apply. Reply STOP to opt out.</p>
+  </form>
+</div></dialog>
+</main>
+<footer><div class="wrap">
+  <img src="assets/logo.svg" width="3548" height="1774" alt="LegacyBridge Insurance Solutions" loading="lazy">
+  <div>
+    <p>LegacyBridge Insurance Solutions is a private insurance agency. It is not connected with or endorsed by the U.S. government or the federal Medicare program. This class is an educational event. No specific plans or plan benefits are presented.</p>
+    <p data-tpmo hidden></p>
+    <p data-legal hidden></p>
+    <p>&copy; <span data-year>2027</span> LegacyBridge Insurance Solutions. All rights reserved.</p>
+  </div>
+</div></footer>
+
+<script src="config.js"></script>
+<script>
+LB.init();
+(function(){
+  var VARIANT='B';
+  var d=document,$=function(s){return d.querySelector(s)},all=function(s,r){return [].slice.call((r||d).querySelectorAll(s))};
+  var e=LB.next();
+  if(e){var day=LB.fmt(e,{weekday:'long',month:'long',day:'numeric'}),t=LB.time(e);
+    all('[data-when]').forEach(function(n){n.textContent=day+' at '+t+'.'});
+    all('[data-line]').forEach(function(n){n.textContent=day+' at '+t+'. Free. No plans sold in class.'});}
+  var mq=matchMedia('(max-width:980px)');
+  all('.faq dl>div').forEach(function(q,i){var dt=q.querySelector('dt'),dd=q.querySelector('dd'),b=null;if(!i)q.classList.add('open');
+    function sync(){if(mq.matches){dt.setAttribute('role','button');dt.tabIndex=0;dt.setAttribute('aria-expanded',q.classList.contains('open'))}else{dt.removeAttribute('role');dt.removeAttribute('tabindex');dt.removeAttribute('aria-expanded')}}
+    function tog(){if(mq.matches){q.classList.toggle('open');sync()}}
+    dt.addEventListener('click',tog);dt.addEventListener('keydown',function(k){if(k.key==='Enter'||k.key===' '){k.preventDefault();tog()}});mq.addEventListener('change',sync);sync()});
+  var dlg=$('#dlg'),f=$('#reg'),ph=$('#phone');
+  all('[data-open]').forEach(function(b){b.addEventListener('click',function(){dlg.showModal();setTimeout(function(){$('#full_name').focus()},60)})});
+  $('[data-close]').addEventListener('click',function(){dlg.close()});dlg.addEventListener('click',function(x){if(x.target===dlg)dlg.close()});
+  function digits(v){v=v.replace(/\D/g,'');if(v.length>10&&v[0]==='1')v=v.slice(1);return v.slice(0,10)}
+  ph.addEventListener('input',function(){var v=digits(ph.value);ph.value=v.length>6?'('+v.slice(0,3)+') '+v.slice(3,6)+'-'+v.slice(6):v.length>3?'('+v.slice(0,3)+') '+v.slice(3):v});
+  var rule={full_name:function(v){return /\S+\s+\S+/.test(v.trim())},email:function(v){return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim())},phone:function(v){return digits(v).length===10}};
+  function ok(i){var g=rule[i.name](i.value);i.closest('.f').classList.toggle('bad',!g);i.setAttribute('aria-invalid',!g);return g}
+  var ins=all('input',f);ins.forEach(function(i){i.addEventListener('blur',function(){if(i.value)ok(i)});i.addEventListener('input',function(){if(i.closest('.f').classList.contains('bad'))ok(i)})});
+  var busy=false;
+  f.addEventListener('submit',function(x){x.preventDefault();if(busy)return;var bad=ins.filter(function(i){return !ok(i)});if(bad.length){bad[0].focus();return}
+    busy=true;var b=f.querySelector('.btn');b.disabled=true;b.querySelector('span').textContent='Saving Your Seat';
+    var n=f.full_name.value.trim().replace(/\s+/g,' '),s=n.indexOf(' '),q=new URLSearchParams(location.search);
+    var data={full_name:n,first_name:n.slice(0,s),last_name:n.slice(s+1),email:f.email.value.trim(),phone:'+1'+digits(ph.value),source:'New To Medicare Webinar',variant:VARIANT,page:location.origin+location.pathname,class_start:e?e.toISOString():'',consent:f.querySelector('.consent').textContent,submitted_at:new Date().toISOString()};
+    ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid'].forEach(function(k){if(q.get(k))data[k]=q.get(k)});
+    ['_fbp','_fbc'].forEach(function(k){var m=d.cookie.match('(?:^|; )'+k+'=([^;]+)');if(m)data[k.slice(1)]=m[1]});
+    try{sessionStorage.setItem('lb_first',data.first_name)}catch(z){}
+    var gone=false,go=function(){if(!gone){gone=true;location.href=LB.THANKS}};
+    if(!LB.WEBHOOK){setTimeout(go,350);return}
+    setTimeout(go,2500);fetch(LB.WEBHOOK,{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(data).toString()}).then(go,go)});
+})();
+</script>
+<script async src="https://javmartz04-ship-it.github.io/brandridge-tracker/t.js" data-client="legacybridge" data-name="LegacyBridge Insurance Solutions" data-funnel="New To Medicare Webinar"></script>
+</body>
+</html>
